@@ -12,7 +12,7 @@ A productive review starts with a specific question. You might want to understan
 
 Good poker hand analysis involves reconstructing the decision rather than judging it solely by the outcome. A player can make a profitable decision and lose the pot, just as a poor decision can occasionally produce a winning result. If you evaluate decisions according to the cards that appeared afterward, your conclusions will often be distorted by hindsight.
 
-For every important hand, consider the following factors:
+**For every important hand, consider the following factors:**
 
 Your position and the positions of your opponents.
 Effective stack sizes and the pot size at each street.
