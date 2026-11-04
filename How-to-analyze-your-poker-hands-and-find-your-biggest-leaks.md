@@ -206,4 +206,5 @@ A regular schedule is usually more effective than occasional intensive sessions.
 
 **6. How can I tell whether an adjustment is working?**
 Look for evidence that your decisions have become more consistent with the intended strategy and that the original mistake appears less frequently in relevant situations. Results can provide useful context, but short-term performance alone is not sufficient to establish whether an adjustment is successful.
+
 The original article: https://boosty.to/vgvvgg/posts/a58caa38-93e3-4012-88c3-cbba4248da3e 
