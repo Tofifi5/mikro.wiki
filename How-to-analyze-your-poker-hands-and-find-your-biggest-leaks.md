@@ -1,4 +1,4 @@
-Why hand analysis is essential for long-term poker improvement
+**Why hand analysis is essential for long-term poker improvement**
 
 Improving at poker requires more than playing a large number of hands. Experience helps you recognize familiar situations, but it does not automatically correct mistakes. Players can repeat the same errors for thousands of hands without realizing how much those decisions affect their long-term results. The difference between simply playing and deliberately studying your game is the ability to identify these patterns and turn them into practical adjustments.
 
@@ -6,7 +6,7 @@ A structured review process helps you understand why a decision was profitable o
 
 The purpose of poker base analysis is to find recurring strategic patterns across your game rather than judge your ability by a few memorable hands. Individual examples can reveal interesting situations, but a broader sample helps you distinguish an isolated mistake from a systematic leak. By combining hand histories, statistical evidence, range analysis, and theoretical tools, you can build a more accurate picture of your current strategy.
 
-What makes a useful poker hand review?
+**What makes a useful poker hand review?**
 
 A productive review starts with a specific question. You might want to understand why you are losing money from the blinds, whether you defend too widely against three-bets, or why your river decisions produce inconsistent results. A clear question makes the review more focused and helps you identify evidence that can confirm or challenge your assumptions.
 
@@ -23,7 +23,7 @@ Opponent tendencies supported by reliable observations.
 The strategic objective behind your chosen action.
 The goal is not to find a theoretical explanation for every single decision. It is to understand the most important strategic factors, recognize repeated mistakes, and determine which adjustments are likely to have the greatest impact on your results.
 
-Start with the right hands
+**Start with the right hands**
 
 Reviewing every hand in a large database is rarely the most efficient way to study. Some hands are strategically straightforward, while others contain several difficult decisions that deserve closer attention. Selecting relevant examples allows you to concentrate on situations where your understanding is incomplete or where a small adjustment could produce meaningful improvements.
 
@@ -35,7 +35,7 @@ It is also useful to include hands where you won a large pot. These examples can
 
 Finally, keep a record of the questions that remain unresolved. Rather than repeatedly reviewing the same situation without reaching a conclusion, group related hands together and investigate them systematically. This makes your study sessions more organized and gives you a practical list of topics to revisit.
 
-Reconstruct the hand before evaluating it
+**Reconstruct the hand before evaluating it**
 
 Before deciding whether an action was correct, rebuild the hand from the beginning. Record the positions, effective stacks, preflop actions, board cards, pot size, and bet sizes. Small details can change the strategic context substantially, so avoid skipping information simply because the hand appears familiar.
 
@@ -47,7 +47,7 @@ Ask yourself what you were trying to achieve with the action you selected. Were 
 
 Only after reconstructing the situation should you compare your original decision with alternative lines. This order reduces hindsight bias and helps you understand which information was genuinely available at the time.
 
-Understand ranges rather than isolated hands
+**Understand ranges rather than isolated hands**
 
 Thinking about a single hand is often less useful than evaluating the full range of possible holdings. When an opponent raises preflop, their range may contain premium pairs, strong broadway combinations, suited hands, and other holdings depending on position and strategy. Your decisions should account for this distribution rather than assume that the opponent always has a particular type of hand.
 
@@ -59,7 +59,7 @@ Postflop analysis should also account for range advantage and nut advantage. Ran
 
 Do not treat a chart as an answer to every situation. Charts and solver outputs depend on assumptions, including positions, stack sizes, rake, and available actions. Use them as strategic references, then consider whether the assumptions match the game you actually play.
 
-Use statistics to identify potential leaks
+**Use statistics to identify potential leaks**
 
 A database provides evidence that individual hand reviews cannot always reveal. Instead of examining only a few selected examples, you can compare thousands of decisions and identify patterns that occur repeatedly. This is especially useful when you suspect a leak but are unsure whether it is significant enough to deserve attention.
 
@@ -73,7 +73,7 @@ Look for relationships between statistics rather than focusing on a single numbe
 
 Remember that a database describes the hands you have played, not every possible situation. Some filters may contain too few examples to support a strong conclusion. Treat uncertain findings as hypotheses to investigate rather than definitive evidence of a weakness.
 
-Examine preflop decisions first
+**Examine preflop decisions first**
 
 Preflop decisions establish the conditions for every later street. Entering a pot with an unsuitable range can create difficult postflop situations, while a well-constructed preflop strategy makes later decisions more manageable. For this reason, preflop review is often a productive starting point.
 
@@ -85,7 +85,7 @@ Pay attention to effective stack sizes. A hand that performs well at deeper stac
 
 Once you identify a possible preflop leak, review a meaningful group of hands rather than relying on one example. Compare your actual actions with a suitable baseline, then determine whether the difference is a mistake, a deliberate exploit, or a consequence of the specific pool you face.
 
-Evaluate flop decisions and board textures
+**Evaluate flop decisions and board textures**
 
 Flop play depends on how the board interacts with both players' ranges. A dry, disconnected board creates different strategic incentives from a coordinated board containing multiple straight and flush draws. Understanding these differences helps you choose better bet sizes and decide which hands should bet, check, call, or raise.
 
@@ -97,7 +97,7 @@ Also examine how your individual hands perform within the wider strategy. Strong
 
 When reviewing a flop decision, ask what you expect your opponent to fold, call, or raise. A bet is not automatically profitable because it represents strength. Its value depends on the response ranges, the size of the pot, future street play, and how the action affects your overall range.
 
-Improve turn and river decisions
+**Improve turn and river decisions**
 
 Turn and river decisions often involve larger pots and more complex trade-offs. As the hand progresses, the ranges become narrower, bet sizes become more consequential, and the cost of a mistake can increase. These streets therefore deserve careful attention during database review.
 
@@ -111,7 +111,7 @@ When bluffing, ask which better hands can fold and whether your line credibly re
 
 Use groups of similar river situations to look for repeated patterns. You might discover that you call too often against large bets, miss thin value bets, or choose bluffs that block the hands you want your opponent to fold. Such patterns are more actionable than simply reviewing the largest pots you lost.
 
-Apply solvers without losing strategic understanding
+**Apply solvers without losing strategic understanding**
 
 Solvers can help you investigate difficult decisions by calculating strategies under specified assumptions. They provide useful reference points for betting frequencies, sizes, and the distribution of actions across different hands. However, solver outputs are only as relevant as the model and inputs used to generate them.
 
@@ -123,7 +123,7 @@ It is also important to distinguish between theoretical strategy and practical e
 
 The aim of poker analysis is not to follow software output blindly. It is to use tools to test ideas, understand strategic trade-offs, and identify adjustments that are relevant to your real playing environment.
 
-Turn analytical findings into practical adjustments
+**Turn analytical findings into practical adjustments**
 
 Finding a leak is only the beginning. Improvement happens when you convert the finding into a specific change in your decision-making process. Without an implementation plan, even a thorough review can produce little practical benefit.
 
@@ -137,7 +137,7 @@ Use notes, marked hands, and short summaries to make your findings accessible du
 
 Finally, return to the same type of situation after playing more hands. Check whether your decisions have changed and whether the original concern still appears in your database. Do not expect every adjustment to produce an immediate increase in results, because short-term outcomes remain affected by variance. Focus on decision quality and the evidence available over time.
 
-When professional database analysis can help
+**When professional database analysis can help**
 
 Independent review can be valuable when you have studied your own hands extensively but continue to encounter the same problems. Players often develop assumptions about their strategy that make certain mistakes difficult to notice. A second perspective can challenge those assumptions and help separate genuine leaks from normal variation.
 
@@ -151,7 +151,7 @@ Before arranging a review, prepare information about your discipline, regular st
 
 You can learn more about the database review services offered by[ BaseAnalise](https://baseanalise.com/) and consider whether a structured review fits your current goals. The most useful format is one that addresses your actual playing conditions and provides findings you can apply consistently.
 
-Build a repeatable study routine
+**Build a repeatable study routine**
 
 Consistent study is generally more useful than occasional, unstructured sessions. A routine allows you to revisit important concepts, check whether adjustments are working, and build a connected understanding of strategy instead of collecting disconnected tips.
 
@@ -165,7 +165,7 @@ A balanced online poker training routine should also include time for reviewing 
 
 As your understanding improves, update your study priorities. A leak that once caused substantial problems may become less important after you correct it. New weaknesses may emerge as you move up in stakes or encounter stronger opponents. Treat your study plan as a process that evolves with your game.
 
-Common mistakes that reduce the value of analysis
+**Common mistakes that reduce the value of analysis**
 
 Even motivated players can make their review sessions less effective by using unreliable methods or drawing conclusions too quickly. Recognizing these mistakes helps you get more value from the time you spend studying.
 
@@ -179,7 +179,7 @@ Players may also copy solver recommendations without checking the assumptions. S
 
 Finally, avoid studying without recording conclusions. If every session ends with a vague impression that you need to improve, the analysis is unlikely to change your decisions. Write down the leak, the evidence supporting it, the adjustment you plan to make, and the conditions under which it applies.
 
-Conclusion: Make every review count
+**Conclusion: Make every review count**
 
 Improving at poker is a process of identifying mistakes, testing assumptions, and applying better decisions consistently. Playing more hands provides experience, but structured review helps you understand which parts of your strategy need attention and why.
 
@@ -187,23 +187,23 @@ Start with focused questions, select representative hands, reconstruct the decis
 
 The most effective study process is not necessarily the one that produces the most notes or reviews the greatest number of hands. It is the one that helps you recognize recurring situations, understand the strategic principles behind them, and make more informed decisions at the tables.
 
-Frequently asked questions
+**Frequently asked questions**
 
-1. How many hands do I need before reviewing my database?
+**1. How many hands do I need before reviewing my database?**
 The required sample depends on the statistic and the question you are investigating. Some strategic mistakes can be identified from a relatively small group of clearly relevant hands, while reliable conclusions about win rates or less frequent situations usually require much larger samples.
 
-2. Should I review winning hands as well as losing hands?
+**2. Should I review winning hands as well as losing hands?**
 Yes. Winning hands can contain strategic mistakes that were hidden by a favorable outcome, while losing hands can result from sound decisions followed by unfavorable cards. Reviewing both types reduces outcome bias and gives you a more balanced view of your strategy.
 
-3. What should I investigate first if my results are poor?
+**3. What should I investigate first if my results are poor?**
 Begin with broad performance patterns, including results by position and the types of pots where you lose the most. Use those findings to select specific situations for closer review instead of changing several parts of your strategy at once.
 
-4. Do I need a solver to improve my decisions?
+**4. Do I need a solver to improve my decisions?**
 No. A solver can help clarify complex strategic situations, but database filters, hand histories, and sound strategic principles are also valuable. The important part is understanding why a decision is appropriate and when the underlying assumptions apply.
 
-5. How often should I review my hands?
+**5. How often should I review my hands?**
 A regular schedule is usually more effective than occasional intensive sessions. Choose a frequency you can maintain, focus on a manageable topic each time, and revisit previous conclusions to reinforce the adjustments you are trying to implement.
 
-6. How can I tell whether an adjustment is working?
+**6. How can I tell whether an adjustment is working?**
 Look for evidence that your decisions have become more consistent with the intended strategy and that the original mistake appears less frequently in relevant situations. Results can provide useful context, but short-term performance alone is not sufficient to establish whether an adjustment is successful.
 The original article: https://boosty.to/vgvvgg/posts/a58caa38-93e3-4012-88c3-cbba4248da3e 
